@@ -1,0 +1,284 @@
+# Famous Philosophers
+
+> Rankings of philosophers by area, subfield, country, continent and topic. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. A BiblioVerse project.
+
+## Quick answers
+
+- Who are the most famous philosophers? By the number of Wikipedia languages with an article, counted on 28 December 2026, the first are Confucius, Isaac Newton and Albert Einstein.
+- How is the ranking made? The order follows the number of Wikipedia languages with an article about the person. It measures fame, not quality. Only a few special lists follow an editorial choice.
+- Which areas of philosophy have their own ranking? Metaphysics, Epistemology, Logic, Ethics, Political Philosophy and Law, Aesthetics and Philosophy of Art, Philosophy of Mind, Philosophy of Language, Philosophy of Science, Philosophy of Religion, Other areas, plus lists by period, tradition, country and continent.
+
+## Areas
+
+- [Overall](https://famousphilosophers.biblioverse.org/areas/overall.html): The names that have weighed most in philosophy as a whole, across all areas and periods. Top: Confucius, Isaac Newton, Albert Einstein, Aristotle, Plato, Karl Marx, Vladimir Lenin, Mahatma Gandhi, Galileo Galilei, Socrates.
+- [Metaphysics](https://famousphilosophers.biblioverse.org/areas/metaphysics.html): What exists and how reality is structured. Top: Aristotle, Plato, René Descartes, Immanuel Kant, Friedrich Nietzsche, Augustine of Hippo, Thomas Aquinas, Avicenna, Gottfried Wilhelm Leibniz, Laozi.
+- [Epistemology](https://famousphilosophers.biblioverse.org/areas/epistemology.html): What it is to know, justify and doubt. Top: Aristotle, Plato, René Descartes, Immanuel Kant, Augustine of Hippo, Jean-Jacques Rousseau, Avicenna, Gottfried Wilhelm Leibniz, John Locke, Ludwig Wittgenstein.
+- [Logic](https://famousphilosophers.biblioverse.org/areas/logic.html): The forms of valid reasoning. Top: Aristotle, René Descartes, Immanuel Kant, Thomas Aquinas, Avicenna, Gottfried Wilhelm Leibniz, Ludwig Wittgenstein, Bertrand Russell, Francis Bacon, Averroes.
+- [Ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html): How one should live and act. Top: Confucius, Aristotle, Plato, Socrates, Immanuel Kant, Friedrich Nietzsche, Adam Smith, Alan Turing, Thomas Aquinas, Jean-Jacques Rousseau.
+- [Political Philosophy and Law](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html): Power, justice, freedom and law. Top: Confucius, Aristotle, Plato, Karl Marx, Leo Tolstoy, Immanuel Kant, Voltaire, Adam Smith, Jean-Jacques Rousseau, Thomas Aquinas.
+- [Aesthetics and Philosophy of Art](https://famousphilosophers.biblioverse.org/areas/aesthetics-and-philosophy-of-art.html): Beauty, taste and what art is. Top: Aristotle, Plato, Johann Wolfgang von Goethe, Leo Tolstoy, Victor Hugo, Immanuel Kant, Voltaire, Friedrich Nietzsche, Jean-Jacques Rousseau, Georg Wilhelm Friedrich Hegel.
+- [Philosophy of Mind](https://famousphilosophers.biblioverse.org/areas/philosophy-of-mind.html): Consciousness, thought and their relation to the body. Top: Aristotle, René Descartes, Immanuel Kant, Alan Turing, Gottfried Wilhelm Leibniz, John Locke, Jean-Paul Sartre, Noam Chomsky, Ludwig Wittgenstein, Baruch Spinoza.
+- [Philosophy of Language](https://famousphilosophers.biblioverse.org/areas/philosophy-of-language.html): Meaning, reference, truth and use. Top: Aristotle, Plato, Friedrich Nietzsche, Thomas Aquinas, Jean-Jacques Rousseau, John Locke, Noam Chomsky, Ludwig Wittgenstein, Bertrand Russell, Martin Heidegger.
+- [Philosophy of Science](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html): Method, explanation and what science tells us. Top: Aristotle, Plato, Karl Marx, Galileo Galilei, René Descartes, Immanuel Kant, Nicolaus Copernicus, Avicenna, Gottfried Wilhelm Leibniz, Johannes Kepler.
+- [Philosophy of Religion](https://famousphilosophers.biblioverse.org/areas/philosophy-of-religion.html): God, faith, reason and evil. Top: Aristotle, Plato, Karl Marx, Martin Luther, René Descartes, Immanuel Kant, Voltaire, Friedrich Nietzsche, Augustine of Hippo, Thomas Aquinas.
+- [Other areas](https://famousphilosophers.biblioverse.org/areas/other-areas.html): History, education and technology. Top: Confucius, Aristotle, Plato, Karl Marx, Immanuel Kant, Jean-Jacques Rousseau, John Locke, Georg Wilhelm Friedrich Hegel, Ibn Khaldun, Martin Heidegger.
+- [Periods of history](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html): Everyone on the site, by period of birth, from all regions. Top: Aristotle, Plato, Karl Marx, Socrates, René Descartes, Immanuel Kant, Friedrich Nietzsche, Augustine of Hippo, Thomas Aquinas, Jean-Jacques Rousseau.
+- [World traditions](https://famousphilosophers.biblioverse.org/areas/world-traditions.html): Philosophy beyond the European canon. Top: Confucius, Avicenna, Laozi, Ibn Khaldun, Al-Ghazali, Zhu Xi, Nagarjuna, Averroes, Maimonides, Al-Farabi.
+- [Topics](https://famousphilosophers.biblioverse.org/areas/topics.html): Who has written about specific subjects, from abortion to dreams.
+- [By continent](https://famousphilosophers.biblioverse.org/areas/by-continent.html): By place of birth.
+- [Special lists](https://famousphilosophers.biblioverse.org/areas/special-lists.html): Cuts of the canon and one editorial choice.
+
+## Subfields, schools and topics
+
+- [Ontology and universals](https://famousphilosophers.biblioverse.org/areas/metaphysics.html#ontology-and-universals): Aristotle, Plato, Bertrand Russell, Edmund Husserl, William of Ockham
+- [Philosophy of time and space](https://famousphilosophers.biblioverse.org/areas/metaphysics.html#philosophy-of-time-and-space): Isaac Newton, Aristotle, Immanuel Kant, Augustine of Hippo, Avicenna
+- [Causation and laws of nature](https://famousphilosophers.biblioverse.org/areas/metaphysics.html#causation-and-laws-of-nature): Aristotle, Immanuel Kant, Bertrand Russell, Al-Ghazali, David Hume
+- [Free will](https://famousphilosophers.biblioverse.org/areas/metaphysics.html#free-will): Aristotle, Martin Luther, René Descartes, Immanuel Kant, Augustine of Hippo
+- [Personal identity](https://famousphilosophers.biblioverse.org/areas/metaphysics.html#personal-identity): Immanuel Kant, Gottfried Wilhelm Leibniz, John Locke, Nagarjuna, David Hume
+- [Modality and possible worlds](https://famousphilosophers.biblioverse.org/areas/metaphysics.html#modality-and-possible-worlds): Aristotle, René Descartes, Immanuel Kant, Avicenna, Gottfried Wilhelm Leibniz
+- [Social ontology](https://famousphilosophers.biblioverse.org/areas/metaphysics.html#social-ontology): Karl Marx, Max Weber, Georg Wilhelm Friedrich Hegel, David Hume, Émile Durkheim
+- [Justification and the analysis of knowledge](https://famousphilosophers.biblioverse.org/areas/epistemology.html#justification-and-the-analysis-of-knowledge): Aristotle, Plato, René Descartes, Immanuel Kant, John Locke
+- [Skepticism](https://famousphilosophers.biblioverse.org/areas/epistemology.html#skepticism): René Descartes, Immanuel Kant, Georg Wilhelm Friedrich Hegel, Cicero, Ludwig Wittgenstein
+- [Social and feminist epistemology](https://famousphilosophers.biblioverse.org/areas/epistemology.html#social-and-feminist-epistemology): David Hume, Michel Foucault, John Dewey, Thomas Kuhn, Charles Sanders Peirce
+- [Formal epistemology](https://famousphilosophers.biblioverse.org/areas/epistemology.html#formal-epistemology): John Maynard Keynes, Blaise Pascal, Pierre-Simon Laplace, Jacob Bernoulli, Rudolf Carnap
+- [Epistemic injustice](https://famousphilosophers.biblioverse.org/areas/epistemology.html#epistemic-injustice): Gayatri Chakravorty Spivak, Patricia Hill Collins, Miranda Fricker, Linda Martín Alcoff, Djamila Ribeiro
+- [Biases and prejudices](https://famousphilosophers.biblioverse.org/areas/epistemology.html#biases-and-prejudices): René Descartes, Jean-Paul Sartre, Francis Bacon, David Hume, Edmund Burke
+- [Ancient and medieval logic](https://famousphilosophers.biblioverse.org/areas/logic.html#ancient-and-medieval-logic): Aristotle, Avicenna, Galen, Averroes, Al-Farabi
+- [Mathematical logic and philosophy of logic](https://famousphilosophers.biblioverse.org/areas/logic.html#mathematical-logic-and-philosophy-of-logic): Alan Turing, David Hilbert, Ludwig Wittgenstein, Bertrand Russell, John von Neumann
+- [Argumentation and rhetoric](https://famousphilosophers.biblioverse.org/areas/logic.html#argumentation-and-rhetoric): Aristotle, Plato, John Locke, Cicero, Arthur Schopenhauer
+- [Non-classical logics](https://famousphilosophers.biblioverse.org/areas/logic.html#non-classical-logics): Kurt Gödel, Andrey Kolmogorov, Saul Kripke, Lotfi A. Zadeh, Jan Łukasiewicz
+- [Fallacies](https://famousphilosophers.biblioverse.org/areas/logic.html#fallacies): Aristotle, John Locke, Galen, Arthur Schopenhauer, John Stuart Mill
+- [Classical logic](https://famousphilosophers.biblioverse.org/areas/logic.html#classical-logic): Aristotle, Alan Turing, Gottfried Wilhelm Leibniz, David Hilbert, Ludwig Wittgenstein
+- [Formal logic](https://famousphilosophers.biblioverse.org/areas/logic.html#formal-logic): Aristotle, Avicenna, Gottfried Wilhelm Leibniz, Lewis Carroll, Kurt Gödel
+- [Informal logic](https://famousphilosophers.biblioverse.org/areas/logic.html#informal-logic): Stephen Toulmin, Chaïm Perelman, Max Black, Monroe Beardsley, Michael Scriven
+- [Paraconsistent logic](https://famousphilosophers.biblioverse.org/areas/logic.html#paraconsistent-logic): Jan Łukasiewicz, Robert Brandom, Nicholas Rescher, Graham Priest, Jean-Yves Béziau
+- [Metaethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#metaethics): Plato, Immanuel Kant, David Hume, Sam Harris, A. J. Ayer
+- [Normative ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#normative-ethics): Aristotle, Immanuel Kant, John Stuart Mill, Jeremy Bentham, John Rawls
+- [Moral psychology](https://famousphilosophers.biblioverse.org/areas/ethics.html#moral-psychology): Aristotle, Plato, Immanuel Kant, Friedrich Nietzsche, Adam Smith
+- [Ethics of technology and AI](https://famousphilosophers.biblioverse.org/areas/ethics.html#ethics-of-technology-and-ai): Martin Heidegger, Yuval Noah Harari, Herbert Marcuse, Luciano Floridi, Nick Bostrom
+- [Philosophy of artificial intelligence](https://famousphilosophers.biblioverse.org/areas/ethics.html#philosophy-of-artificial-intelligence): Alan Turing, Isaac Asimov, Daniel Dennett, Hilary Putnam, John Searle
+- [Existential risks](https://famousphilosophers.biblioverse.org/areas/ethics.html#existential-risks): Bertrand Russell, H. G. Wells, Carl Sagan, Karl Jaspers, Nick Bostrom
+- [Suffering risks](https://famousphilosophers.biblioverse.org/areas/ethics.html#suffering-risks): Nick Bostrom, Eliezer Yudkowsky, David Pearce, Stefan Lorenz Sorgner, Thomas Metzinger
+- [Transhumanism](https://famousphilosophers.biblioverse.org/areas/ethics.html#transhumanism): Jürgen Habermas, Francis Fukuyama, Marvin Minsky, Pierre Teilhard de Chardin, J. B. S. Haldane
+- [Longtermism](https://famousphilosophers.biblioverse.org/areas/ethics.html#longtermism): John Stuart Mill, Jeremy Bentham, John Rawls, Peter Singer, Nick Bostrom
+- [Neuroethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#neuroethics): Patricia Churchland, Michael Gazzaniga, Thomas Metzinger, Anders Sandberg, Nikolas Rose
+- [Climate ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#climate-ethics): Peter Singer, Cass Sunstein, Chris Cuomo, Kohei Saito, Clive Hamilton
+- [Bioethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#bioethics): Peter Singer, Hans Jonas, Judith Jarvis Thomson, Mary Warnock, Baroness Warnock, James Rachels
+- [Animal ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#animal-ethics): Charles Darwin, Pythagoras, Arthur Schopenhauer, David Hume, Plutarch
+- [New animal ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#new-animal-ethics): Peter Singer, Martha Nussbaum, Will Kymlicka, David Pearce, Thomas Metzinger
+- [Environmental ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#environmental-ethics): Henry David Thoreau, Albert Schweitzer, Vandana Shiva, Murray Bookchin, Arne Næss
+- [Moral objectivism](https://famousphilosophers.biblioverse.org/areas/ethics.html#moral-objectivism): Plato, Immanuel Kant, Peter Singer, G. E. Moore, Thomas Nagel
+- [Moral subjectivism](https://famousphilosophers.biblioverse.org/areas/ethics.html#moral-subjectivism): Friedrich Nietzsche, Jean-Paul Sartre, Bertrand Russell, Thomas Hobbes, David Hume
+- [Relativism](https://famousphilosophers.biblioverse.org/areas/ethics.html#relativism): Friedrich Nietzsche, Michel de Montaigne, Protagoras, Franz Boas, Ruth Benedict
+- [Consequentialism: the family](https://famousphilosophers.biblioverse.org/areas/ethics.html#consequentialism-the-family): John Stuart Mill, Amartya Sen, Jeremy Bentham, Mozi, Peter Singer
+- [Act consequentialism](https://famousphilosophers.biblioverse.org/areas/ethics.html#act-consequentialism): Jeremy Bentham, Peter Singer, G. E. Moore, J. J. C. Smart, James Rachels
+- [Rule consequentialism](https://famousphilosophers.biblioverse.org/areas/ethics.html#rule-consequentialism): John Stuart Mill, George Berkeley, John Harsanyi, John Austin, R. M. Hare
+- [Classical utilitarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#classical-utilitarianism): Epicurus, John Stuart Mill, Jeremy Bentham, Mozi, Peter Singer
+- [Preference utilitarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#preference-utilitarianism): Amartya Sen, Kenneth Arrow, Peter Singer, John Harsanyi, R. M. Hare
+- [Average utilitarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#average-utilitarianism): John Rawls, Peter Singer, John Harsanyi, Henry Sidgwick, Derek Parfit
+- [Prioritarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#prioritarianism): Amartya Sen, John Rawls, Thomas Nagel, Derek Parfit, Harry Frankfurt
+- [Maximin](https://famousphilosophers.biblioverse.org/areas/ethics.html#maximin): Amartya Sen, John Rawls, Kenneth Arrow, Edmund Phelps, Robert Nozick
+- [Egalitarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#egalitarianism): Jean-Jacques Rousseau, Amartya Sen, John Rawls, François-Noël Babeuf, Ronald Dworkin
+- [Sufficientarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#sufficientarianism): Amartya Sen, Martha Nussbaum, Derek Parfit, Joseph Raz, Harry Frankfurt
+- [Priority to suffering](https://famousphilosophers.biblioverse.org/areas/ethics.html#priority-to-suffering): Nagarjuna, Arthur Schopenhauer, Karl Popper, Mahavira, Simone Weil
+- [Negative utilitarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#negative-utilitarianism): Arthur Schopenhauer, Karl Popper, Mahavira, Peter Singer, Eduard von Hartmann
+- [Exclusively negative ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#exclusively-negative-ethics): Arthur Schopenhauer, Karl Popper, Emil Cioran, Richard Rorty, Eduard von Hartmann
+- [Mohism](https://famousphilosophers.biblioverse.org/areas/ethics.html#mohism): Mencius, Zhuang Zhou, Han Fei, Mozi, Joseph Needham
+- [Effective altruism](https://famousphilosophers.biblioverse.org/areas/ethics.html#effective-altruism): Angus Deaton, Peter Singer, Nick Bostrom, Carol J. Adams, Rutger Bregman
+- [Deontology: the family](https://famousphilosophers.biblioverse.org/areas/ethics.html#deontology-the-family): Immanuel Kant, Robert Nozick, G. E. M. Anscombe, Thomas Nagel, Philippa Foot
+- [Kantian deontology](https://famousphilosophers.biblioverse.org/areas/ethics.html#kantian-deontology): Immanuel Kant, John Rawls, Emmanuel Levinas, Hermann Cohen, Derek Parfit
+- [Absolutist deontology](https://famousphilosophers.biblioverse.org/areas/ethics.html#absolutist-deontology): Immanuel Kant, Augustine of Hippo, Thomas Aquinas, Johann Gottlieb Fichte, Robert Nozick
+- [Threshold deontology](https://famousphilosophers.biblioverse.org/areas/ethics.html#threshold-deontology): Robert Nozick, Thomas Nagel, Alan Dershowitz, Michael Walzer, Derek Parfit
+- [Rights-based deontology](https://famousphilosophers.biblioverse.org/areas/ethics.html#rights-based-deontology): John Locke, Robert Nozick, Ronald Dworkin, Tom Regan, H. L. A. Hart
+- [Doctrine of double effect](https://famousphilosophers.biblioverse.org/areas/ethics.html#doctrine-of-double-effect): Thomas Aquinas, Peter Singer, G. E. M. Anscombe, Philippa Foot, Michael Walzer
+- [Pluralist deontology](https://famousphilosophers.biblioverse.org/areas/ethics.html#pluralist-deontology): John Rawls, G. E. Moore, Thomas Reid, Henry Sidgwick, P. F. Strawson
+- [Divine command theory](https://famousphilosophers.biblioverse.org/areas/ethics.html#divine-command-theory): Plato, Søren Kierkegaard, William of Ockham, Abu al-Hasan al-Ash'ari, William Lane Craig
+- [Natural law ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#natural-law-ethics): Aristotle, Thomas Aquinas, John Locke, Cicero, Hugo Grotius
+- [Libertarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#libertarianism): John Locke, Ayn Rand, Robert Nozick, Murray Rothbard, John Hospers
+- [Character and relationships: the family](https://famousphilosophers.biblioverse.org/areas/ethics.html#character-and-relationships-the-family): Confucius, Aristotle, Plato, Socrates, Thomas Aquinas
+- [Virtue ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#virtue-ethics): Confucius, Aristotle, Plato, Adam Smith, Pythagoras
+- [Ethics of care](https://famousphilosophers.biblioverse.org/areas/ethics.html#ethics-of-care): Confucius, Simone de Beauvoir, Arthur Schopenhauer, Emmanuel Levinas, Carol Gilligan
+- [Stoic ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#stoic-ethics): Marcus Aurelius, Seneca the Younger, Epictetus, Zeno of Citium, Posidonius
+- [Existentialist ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#existentialist-ethics): Friedrich Nietzsche, Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger
+- [Pragmatist ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#pragmatist-ethics): William James, Jane Addams, John Dewey, Charles Sanders Peirce, George Herbert Mead
+- [Moral particularism](https://famousphilosophers.biblioverse.org/areas/ethics.html#moral-particularism): Aristotle, Ludwig Wittgenstein, Iris Murdoch, Martha Nussbaum, Bernard Williams
+- [Confucian ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#confucian-ethics): Confucius, Zhu Xi, Mencius, Han Yu, Wang Yangming
+- [Buddhist ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#buddhist-ethics): Nagarjuna, Xuanzang, Vasubandhu, Buddhaghosa, Je Tsongkhapa
+- [Ubuntu](https://famousphilosophers.biblioverse.org/areas/ethics.html#ubuntu): Nelson Mandela, Desmond Tutu, Léopold Sédar Senghor, Julius Nyerere, Steve Biko
+- [Epicureanism](https://famousphilosophers.biblioverse.org/areas/ethics.html#epicureanism): Horace, Epicurus, Lucretius, Pierre Gassendi, Michel Onfray
+- [Cynicism](https://famousphilosophers.biblioverse.org/areas/ethics.html#cynicism): Michel Foucault, Diogenes, Zeno of Citium, Antisthenes, Peter Sloterdijk
+- [Capabilities approach](https://famousphilosophers.biblioverse.org/areas/ethics.html#capabilities-approach): Aristotle, Amartya Sen, John Rawls, Martha Nussbaum, Ronald Dworkin
+- [Perfectionism](https://famousphilosophers.biblioverse.org/areas/ethics.html#perfectionism): Aristotle, Plato, Friedrich Nietzsche, Thomas Aquinas, Gottfried Wilhelm Leibniz
+- [Contractualism: the family](https://famousphilosophers.biblioverse.org/areas/ethics.html#contractualism-the-family): Immanuel Kant, Jean-Jacques Rousseau, John Locke, Thomas Hobbes, Epicurus
+- [Hobbesian contractarianism](https://famousphilosophers.biblioverse.org/areas/ethics.html#hobbesian-contractarianism): Thomas Hobbes, James M. Buchanan, Leo Strauss, J. L. Mackie, Michael Oakeshott
+- [Rawlsian contractualism](https://famousphilosophers.biblioverse.org/areas/ethics.html#rawlsian-contractualism): Amartya Sen, John Rawls, Robert Nozick, Martha Nussbaum, Ronald Dworkin
+- [Scanlonian contractualism](https://famousphilosophers.biblioverse.org/areas/ethics.html#scanlonian-contractualism): Jürgen Habermas, Thomas Nagel, Derek Parfit, Miranda Fricker, Brian Barry
+- [Extended contractualism](https://famousphilosophers.biblioverse.org/areas/ethics.html#extended-contractualism): John Rawls, Peter Singer, Martha Nussbaum, Tom Regan, Antiphon
+- [Discourse ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#discourse-ethics): Jürgen Habermas, Niklas Luhmann, Hans-Hermann Hoppe, Chantal Mouffe, Ágnes Heller
+- [State, contract and power](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#state-contract-and-power): Aristotle, Plato, Karl Marx, Immanuel Kant, Augustine of Hippo
+- [Theories of justice](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#theories-of-justice): Aristotle, Plato, Karl Marx, Immanuel Kant, Thomas Aquinas
+- [Liberalism, conservatism and republicanism](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#liberalism-conservatism-and-republicanism): Immanuel Kant, Voltaire, Adam Smith, Niccolò Machiavelli, John Locke
+- [Marxism, socialism and anarchism](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#marxism-socialism-and-anarchism): Karl Marx, Noam Chomsky, Rosa Luxemburg, Friedrich Engels, Antonio Gramsci
+- [Philosophy of law](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#philosophy-of-law): Plato, Immanuel Kant, Thomas Aquinas, Georg Wilhelm Friedrich Hegel, Cicero
+- [Feminism and gender](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#feminism-and-gender): Simone de Beauvoir, Mary Wollstonecraft, John Stuart Mill, Judith Butler, Angela Davis
+- [Race, colonialism and liberation](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#race-colonialism-and-liberation): Kwame Nkrumah, Edward Said, Frederick Douglass, Angela Davis, W. E. B. Du Bois
+- [Philosophy of disability](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#philosophy-of-disability): Amartya Sen, Peter Singer, Erving Goffman, Martha Nussbaum, Ronald Dworkin
+- [Ethics of immigration](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#ethics-of-immigration): Immanuel Kant, Hannah Arendt, Jacques Derrida, Peter Singer, Giorgio Agamben
+- [Beauty and taste](https://famousphilosophers.biblioverse.org/areas/aesthetics-and-philosophy-of-art.html#beauty-and-taste): Aristotle, Plato, Immanuel Kant, Friedrich Nietzsche, Augustine of Hippo
+- [Theories of art](https://famousphilosophers.biblioverse.org/areas/aesthetics-and-philosophy-of-art.html#theories-of-art): Aristotle, Plato, Leo Tolstoy, Immanuel Kant, Friedrich Nietzsche
+- [Philosophy of design](https://famousphilosophers.biblioverse.org/areas/aesthetics-and-philosophy-of-art.html#philosophy-of-design): Martin Heidegger, John Dewey, Walter Gropius, John Ruskin, Walter Benjamin
+- [Philosophy of music](https://famousphilosophers.biblioverse.org/areas/aesthetics-and-philosophy-of-art.html#philosophy-of-music): Aristotle, Plato, René Descartes, Immanuel Kant, Friedrich Nietzsche
+- [Mind-body problem](https://famousphilosophers.biblioverse.org/areas/philosophy-of-mind.html#mind-body-problem): Aristotle, Plato, René Descartes, Thomas Aquinas, Avicenna
+- [Consciousness](https://famousphilosophers.biblioverse.org/areas/philosophy-of-mind.html#consciousness): René Descartes, Immanuel Kant, John Locke, Jean-Paul Sartre, Bertrand Russell
+- [Cognition and artificial intelligence](https://famousphilosophers.biblioverse.org/areas/philosophy-of-mind.html#cognition-and-artificial-intelligence): Alan Turing, Gottfried Wilhelm Leibniz, Ada Lovelace, Roger Penrose, John McCarthy
+- [Philosophy of perception](https://famousphilosophers.biblioverse.org/areas/philosophy-of-mind.html#philosophy-of-perception): Aristotle, Plato, René Descartes, Immanuel Kant, Thomas Aquinas
+- [Meaning and reference](https://famousphilosophers.biblioverse.org/areas/philosophy-of-language.html#meaning-and-reference): Plato, Ludwig Wittgenstein, Bertrand Russell, John Stuart Mill, William of Ockham
+- [Use, speech acts and interpretation](https://famousphilosophers.biblioverse.org/areas/philosophy-of-language.html#use-speech-acts-and-interpretation): Ludwig Wittgenstein, Martin Heidegger, Umberto Eco, Jürgen Habermas, Jacques Derrida
+- [Conceptual engineering](https://famousphilosophers.biblioverse.org/areas/philosophy-of-language.html#conceptual-engineering): Rudolf Carnap, David Chalmers, P. F. Strawson, Sally Haslanger, Peter Ludlow
+- [Semiotics](https://famousphilosophers.biblioverse.org/areas/philosophy-of-language.html#semiotics): Augustine of Hippo, John Locke, Umberto Eco, Ferdinand de Saussure, Roland Barthes
+- [Method and explanation](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#method-and-explanation): Aristotle, Galileo Galilei, René Descartes, Francis Bacon, Karl Popper
+- [Realism and anti-realism](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#realism-and-anti-realism): Henri Poincaré, Karl Popper, George Berkeley, Ernst Mach, Thomas Kuhn
+- [Philosophy of physics](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#philosophy-of-physics): Isaac Newton, Albert Einstein, Aristotle, René Descartes, Immanuel Kant
+- [Philosophy of biology](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#philosophy-of-biology): Aristotle, Charles Darwin, Immanuel Kant, Richard Dawkins, Ernst Mayr
+- [Philosophy of mathematics](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#philosophy-of-mathematics): Aristotle, Plato, René Descartes, Immanuel Kant, Pythagoras
+- [Philosophy of social science](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#philosophy-of-social-science): Karl Marx, Max Weber, Émile Durkheim, Auguste Comte, Michel Foucault
+- [Philosophy of information](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#philosophy-of-information): Claude Shannon, Andrey Kolmogorov, Norbert Wiener, Rudolf Carnap, John Archibald Wheeler
+- [Philosophy of economics](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#philosophy-of-economics): Aristotle, Karl Marx, Adam Smith, Thomas Aquinas, Max Weber
+- [Demarcation and pseudoscience](https://famousphilosophers.biblioverse.org/areas/philosophy-of-science.html#demarcation-and-pseudoscience): Cicero, Carl Sagan, Karl Popper, Thomas Kuhn, Rudolf Carnap
+- [Arguments for the existence of God](https://famousphilosophers.biblioverse.org/areas/philosophy-of-religion.html#arguments-for-the-existence-of-god): Aristotle, Plato, René Descartes, Immanuel Kant, Thomas Aquinas
+- [The problem of evil](https://famousphilosophers.biblioverse.org/areas/philosophy-of-religion.html#the-problem-of-evil): Immanuel Kant, Voltaire, Augustine of Hippo, Thomas Aquinas, Gottfried Wilhelm Leibniz
+- [Faith, reason and religious experience](https://famousphilosophers.biblioverse.org/areas/philosophy-of-religion.html#faith-reason-and-religious-experience): Immanuel Kant, Augustine of Hippo, Thomas Aquinas, John Locke, Blaise Pascal
+- [Christian philosophy](https://famousphilosophers.biblioverse.org/areas/philosophy-of-religion.html#christian-philosophy): Martin Luther, Augustine of Hippo, Thomas Aquinas, Gottfried Wilhelm Leibniz, Blaise Pascal
+- [Philosophy of history](https://famousphilosophers.biblioverse.org/areas/other-areas.html#philosophy-of-history): Karl Marx, Immanuel Kant, Voltaire, Friedrich Nietzsche, Augustine of Hippo
+- [Philosophy of education](https://famousphilosophers.biblioverse.org/areas/other-areas.html#philosophy-of-education): Confucius, Aristotle, Plato, Socrates, Immanuel Kant
+- [Philosophy of technology](https://famousphilosophers.biblioverse.org/areas/other-areas.html#philosophy-of-technology): Karl Marx, Martin Heidegger, Jürgen Habermas, Walter Benjamin, Herbert Marcuse
+- [Philosophy popularisers](https://famousphilosophers.biblioverse.org/areas/other-areas.html#philosophy-popularisers): Bertrand Russell, Yuval Noah Harari, Jostein Gaarder, Will Durant, Mortimer J. Adler
+- [Philosophy of action](https://famousphilosophers.biblioverse.org/areas/other-areas.html#philosophy-of-action): Aristotle, Immanuel Kant, Thomas Aquinas, Georg Wilhelm Friedrich Hegel, Ludwig Wittgenstein
+- [Death and the meaning of life](https://famousphilosophers.biblioverse.org/areas/other-areas.html#death-and-the-meaning-of-life): Plato, Socrates, Leo Tolstoy, Friedrich Nietzsche, Jean-Paul Sartre
+- [Experimental philosophy](https://famousphilosophers.biblioverse.org/areas/other-areas.html#experimental-philosophy): Kwame Anthony Appiah, Stephen Stich, Joshua Knobe, Shaun Nichols, Joshua Greene
+- [Philosophy of myth](https://famousphilosophers.biblioverse.org/areas/other-areas.html#philosophy-of-myth): Plato, Friedrich Nietzsche, Theodor W. Adorno, Claude Lévi-Strauss, Xenophanes
+- [Ancient philosophy](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#ancient-philosophy): Confucius, Aristotle, Plato, Socrates, Augustine of Hippo
+- [Medieval philosophy](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#medieval-philosophy): Dante Alighieri, Thomas Aquinas, Avicenna, Murasaki Shikibu, Ibn Khaldun
+- [Modern philosophy](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#modern-philosophy): Isaac Newton, Galileo Galilei, Martin Luther, Johann Wolfgang von Goethe, René Descartes
+- [Contemporary philosophy](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#contemporary-philosophy): Albert Einstein, Nelson Mandela, Karl Marx, Vladimir Lenin, Charles Darwin
+- [Phenomenology and existentialism](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#phenomenology-and-existentialism): Friedrich Nietzsche, Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger
+- [Analytic philosophy](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#analytic-philosophy): Ludwig Wittgenstein, Bertrand Russell, Gottlob Frege, John Rawls, Isaiah Berlin
+- [Continental philosophy](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#continental-philosophy): Karl Marx, Friedrich Nietzsche, Jean-Paul Sartre, Simone de Beauvoir, Georg Wilhelm Friedrich Hegel
+- [Post-structuralism and postmodernity](https://famousphilosophers.biblioverse.org/areas/periods-of-history.html#post-structuralism-and-postmodernity): Michel Foucault, Jacques Derrida, Judith Butler, Gilles Deleuze, Jacques Lacan
+- [Chinese philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#chinese-philosophy): Confucius, Laozi, Zhu Xi, Sun Tzu, Mencius
+- [Indian philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#indian-philosophy): Mahatma Gandhi, Rabindranath Tagore, B. R. Ambedkar, Chanakya, Nagarjuna
+- [Islamic philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#islamic-philosophy): Avicenna, Ibn Khaldun, Al-Ghazali, Rumi, Omar Khayyam
+- [Jewish philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#jewish-philosophy): Baruch Spinoza, Maimonides, Martin Buber, Philo, Emmanuel Levinas
+- [African philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#african-philosophy): Kwame Nkrumah, Julius Nyerere, Léopold Sédar Senghor, Ptahhotep, Anton Wilhelm Amo
+- [Latin American philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#latin-american-philosophy): José Martí, Juana Inés de la Cruz, Paulo Freire, Andrés Bello, José Carlos Mariátegui
+- [Brazilian philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#brazilian-philosophy): Paulo Freire, Olavo de Carvalho, Vilém Flusser, Djamila Ribeiro, Roberto Mangabeira Unger
+- [Japanese philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#japanese-philosophy): Murasaki Shikibu, Zeami Motokiyo, Yosano Akiko, Kūkai, Dōgen
+- [Abortion](https://famousphilosophers.biblioverse.org/topics/abortion.html): Peter Singer, Ronald Dworkin, Philippa Foot, R. M. Hare, Judith Jarvis Thomson
+- [Euthanasia](https://famousphilosophers.biblioverse.org/topics/euthanasia.html): Peter Singer, Ronald Dworkin, Philippa Foot, John Finnis, James Rachels
+- [Suicide](https://famousphilosophers.biblioverse.org/topics/suicide.html): Aristotle, Plato, Immanuel Kant, Augustine of Hippo, Thomas Aquinas
+- [Death and immortality](https://famousphilosophers.biblioverse.org/topics/death-and-immortality.html): Plato, Cicero, Martin Heidegger, Arthur Schopenhauer, Seneca the Younger
+- [Procreation and antinatalism](https://famousphilosophers.biblioverse.org/topics/procreation-and-antinatalism.html): Arthur Schopenhauer, Emil Cioran, Al-Ma'arri, Peter Wessel Zapffe, Philipp Mainländer
+- [Death penalty](https://famousphilosophers.biblioverse.org/topics/death-penalty.html): Plato, Karl Marx, Immanuel Kant, Voltaire, Thomas Aquinas
+- [Just war](https://famousphilosophers.biblioverse.org/topics/just-war.html): Immanuel Kant, Augustine of Hippo, Thomas Aquinas, Cicero, Sun Tzu
+- [Weapons](https://famousphilosophers.biblioverse.org/topics/weapons.html): Bertrand Russell, Karl Jaspers, Cesare Beccaria, G. E. M. Anscombe, Günther Anders
+- [Torture](https://famousphilosophers.biblioverse.org/topics/torture.html): Voltaire, Augustine of Hippo, Jean-Paul Sartre, Montesquieu, Michel Foucault
+- [Terrorism](https://famousphilosophers.biblioverse.org/topics/terrorism.html): Noam Chomsky, Albert Camus, Leon Trotsky, Jürgen Habermas, Jacques Derrida
+- [Violence and non-violence](https://famousphilosophers.biblioverse.org/topics/violence-and-non-violence.html): Mahatma Gandhi, Leo Tolstoy, Jean-Paul Sartre, Bertrand Russell, Hannah Arendt
+- [Civil disobedience](https://famousphilosophers.biblioverse.org/topics/civil-disobedience.html): Plato, Mahatma Gandhi, Bertrand Russell, Hannah Arendt, Henry David Thoreau
+- [Democracy](https://famousphilosophers.biblioverse.org/topics/democracy.html): Aristotle, Plato, Jean-Jacques Rousseau, Baruch Spinoza, Karl Popper
+- [Freedom of speech](https://famousphilosophers.biblioverse.org/topics/freedom-of-speech.html): Immanuel Kant, Voltaire, Baruch Spinoza, John Milton, Karl Popper
+- [Censorship and disinformation](https://famousphilosophers.biblioverse.org/topics/censorship-and-disinformation.html): Plato, Karl Marx, Immanuel Kant, George Orwell, Noam Chomsky
+- [Privacy and surveillance](https://famousphilosophers.biblioverse.org/topics/privacy-and-surveillance.html): George Orwell, Michel Foucault, Jeremy Bentham, Gilles Deleuze, Thomas Nagel
+- [Property](https://famousphilosophers.biblioverse.org/topics/property.html): Aristotle, Plato, Karl Marx, Immanuel Kant, Thomas Aquinas
+- [Inequality](https://famousphilosophers.biblioverse.org/topics/inequality.html): Aristotle, Karl Marx, Jean-Jacques Rousseau, Mary Wollstonecraft, Amartya Sen
+- [Global poverty](https://famousphilosophers.biblioverse.org/topics/global-poverty.html): Amartya Sen, John Rawls, Peter Singer, Martha Nussbaum, Thomas Nagel
+- [Basic income](https://famousphilosophers.biblioverse.org/topics/basic-income.html): Bertrand Russell, Thomas Paine, Charles Fourier, Antonio Negri, André Gorz
+- [Racism](https://famousphilosophers.biblioverse.org/topics/racism.html): Jean-Paul Sartre, Hannah Arendt, Angela Davis, W. E. B. Du Bois, Frantz Fanon
+- [Nationalism and patriotism](https://famousphilosophers.biblioverse.org/topics/nationalism-and-patriotism.html): Leo Tolstoy, Rabindranath Tagore, John Stuart Mill, Jürgen Habermas, Johann Gottlieb Fichte
+- [Public happiness and well-being](https://famousphilosophers.biblioverse.org/topics/public-happiness-and-well-being.html): Aristotle, John Stuart Mill, Hannah Arendt, Amartya Sen, Al-Farabi
+- [Speciesism](https://famousphilosophers.biblioverse.org/topics/speciesism.html): Peter Singer, Roger Scruton, Tom Regan, Bernard Williams, Mary Midgley
+- [Sentience](https://famousphilosophers.biblioverse.org/topics/sentience.html): René Descartes, Jeremy Bentham, Peter Singer, Daniel Dennett, Thomas Nagel
+- [Consuming animals](https://famousphilosophers.biblioverse.org/topics/consuming-animals.html): Mahatma Gandhi, Leo Tolstoy, Pythagoras, Arthur Schopenhauer, Plutarch
+- [Wild animal suffering](https://famousphilosophers.biblioverse.org/topics/wild-animal-suffering.html): John Stuart Mill, Martha Nussbaum, Will Kymlicka, Oscar Horta, Yew-Kwang Ng
+- [Welfare biology](https://famousphilosophers.biblioverse.org/topics/welfare-biology.html): Oscar Horta, Yew-Kwang Ng, Mikel Torres, Catia Faria, Luciano Carlos Cunha
+- [Artificial intelligence](https://famousphilosophers.biblioverse.org/topics/artificial-intelligence.html): Alan Turing, Yuval Noah Harari, Daniel Dennett, John Searle, Luciano Floridi
+- [Human enhancement](https://famousphilosophers.biblioverse.org/topics/human-enhancement.html): Jürgen Habermas, Francis Fukuyama, Nick Bostrom, Peter Sloterdijk, Michael Sandel
+- [Sex](https://famousphilosophers.biblioverse.org/topics/sex.html): Plato, Immanuel Kant, Augustine of Hippo, Thomas Aquinas, Jean-Paul Sartre
+- [Non-normative relationships](https://famousphilosophers.biblioverse.org/topics/non-normative-relationships.html): Bertrand Russell, Charles Fourier, Elizabeth Brake, Claudia Card, Carrie Ichikawa Jenkins
+- [Fetish](https://famousphilosophers.biblioverse.org/topics/fetish.html): Jean-Paul Sartre, Simone de Beauvoir, Michel Foucault, Marquis de Sade, Slavoj Žižek
+- [Nudity](https://famousphilosophers.biblioverse.org/topics/nudity.html): Michel de Montaigne, Jacques Derrida, Giorgio Agamben, Jean-Luc Nancy, Mario Perniola
+- [Pornography](https://famousphilosophers.biblioverse.org/topics/pornography.html): Andrea Dworkin, Catharine A. MacKinnon, Helen Longino, Alan Soble, Louise Antony
+- [Prostitution](https://famousphilosophers.biblioverse.org/topics/prostitution.html): Martha Nussbaum, Carole Pateman, Elizabeth S. Anderson, Jason Brennan, Debra Satz
+- [Gender and identity](https://famousphilosophers.biblioverse.org/topics/gender-and-identity.html): Simone de Beauvoir, Judith Butler, Monique Wittig, Seyla Benhabib, Julia Serano
+- [Love and affection](https://famousphilosophers.biblioverse.org/topics/love-and-affection.html): Plato, Georg Wilhelm Friedrich Hegel, Baruch Spinoza, Rumi, Michel de Montaigne
+- [Friendship](https://famousphilosophers.biblioverse.org/topics/friendship.html): Aristotle, Cicero, Michel de Montaigne, Jacques Derrida, Julia Annas
+- [Marriage and family](https://famousphilosophers.biblioverse.org/topics/marriage-and-family.html): Immanuel Kant, Friedrich Engels, Bertrand Russell, John Stuart Mill, Sally Haslanger
+- [Happiness](https://famousphilosophers.biblioverse.org/topics/happiness.html): Aristotle, Augustine of Hippo, Thomas Aquinas, Bertrand Russell, Al-Ghazali
+- [Meaning of life](https://famousphilosophers.biblioverse.org/topics/meaning-of-life.html): Jean-Paul Sartre, Albert Camus, William James, Yuval Noah Harari, Viktor Frankl
+- [Emotions](https://famousphilosophers.biblioverse.org/topics/emotions.html): Aristotle, René Descartes, Adam Smith, Jean-Paul Sartre, Baruch Spinoza
+- [Loneliness](https://famousphilosophers.biblioverse.org/topics/loneliness.html): Friedrich Nietzsche, Petrarch, Arthur Schopenhauer, Hannah Arendt, Michel de Montaigne
+- [Boredom](https://famousphilosophers.biblioverse.org/topics/boredom.html): Blaise Pascal, Bertrand Russell, Martin Heidegger, Søren Kierkegaard, Arthur Schopenhauer
+- [Hope](https://famousphilosophers.biblioverse.org/topics/hope.html): Immanuel Kant, Thomas Aquinas, Albert Camus, Søren Kierkegaard, Paulo Freire
+- [Forgiveness](https://famousphilosophers.biblioverse.org/topics/forgiveness.html): Hannah Arendt, Jacques Derrida, Paul Ricœur, Martha Nussbaum, Joseph Butler
+- [Courage](https://famousphilosophers.biblioverse.org/topics/courage.html): Aristotle, Plato, Thomas Aquinas, Cicero, Michel Foucault
+- [Envy and resentment](https://famousphilosophers.biblioverse.org/topics/envy-and-resentment.html): Aristotle, Immanuel Kant, Friedrich Nietzsche, Adam Smith, Thomas Aquinas
+- [Humour and its limits](https://famousphilosophers.biblioverse.org/topics/humour-and-its-limits.html): Aristotle, Plato, René Descartes, Immanuel Kant, Thomas Aquinas
+- [Addiction](https://famousphilosophers.biblioverse.org/topics/addiction.html): Jon Elster, Harry Frankfurt, Bennett Foddy, Julian Savulescu, Herbert Fingarette
+- [Drugs](https://famousphilosophers.biblioverse.org/topics/drugs.html): John Stuart Mill, William James, Jacques Derrida, Walter Benjamin, Antonio Escohotado
+- [Money](https://famousphilosophers.biblioverse.org/topics/money.html): Aristotle, Plato, Karl Marx, Adam Smith, Thomas Aquinas
+- [Work](https://famousphilosophers.biblioverse.org/topics/work.html): Aristotle, Karl Marx, Adam Smith, Georg Wilhelm Friedrich Hegel, Bertrand Russell
+- [Lying](https://famousphilosophers.biblioverse.org/topics/lying.html): Plato, Immanuel Kant, Friedrich Nietzsche, Augustine of Hippo, Thomas Aquinas
+- [Sport](https://famousphilosophers.biblioverse.org/topics/sport.html): José Ortega y Gasset, Iris Marion Young, Colin McGinn, Simon Critchley, David Papineau
+- [Food](https://famousphilosophers.biblioverse.org/topics/food.html): Plato, Immanuel Kant, Friedrich Nietzsche, Jean-Jacques Rousseau, Plutarch
+- [Existence of God and atheism](https://famousphilosophers.biblioverse.org/topics/existence-of-god-and-atheism.html): René Descartes, Immanuel Kant, Friedrich Nietzsche, Thomas Aquinas, Avicenna
+- [Simulation and reality](https://famousphilosophers.biblioverse.org/topics/simulation-and-reality.html): Jean Baudrillard, Robert Nozick, Hilary Putnam, Nick Bostrom, David Chalmers
+- [Time travel](https://famousphilosophers.biblioverse.org/topics/time-travel.html): Kurt Gödel, Hilary Putnam, Hans Reichenbach, David Lewis, Theodore Sider
+- [Extraterrestrial life](https://famousphilosophers.biblioverse.org/topics/extraterrestrial-life.html): Immanuel Kant, Giordano Bruno, Epicurus, Lucretius, Nicholas of Cusa
+- [Dreams](https://famousphilosophers.biblioverse.org/topics/dreams.html): Aristotle, Plato, René Descartes, Augustine of Hippo, Thomas Hobbes
+- [Xenotransplantation](https://famousphilosophers.biblioverse.org/topics/xenotransplantation.html): Peter Singer, Tom Regan, Bernard Rollin, Arthur Caplan, Raymond Frey
+- [De-extinction](https://famousphilosophers.biblioverse.org/topics/de-extinction.html): Eric Katz, Clare Palmer, Luciano Carlos Cunha, Ronald Sandler, Shlomo Cohen
+- [Etiquette](https://famousphilosophers.biblioverse.org/topics/etiquette.html): Confucius, Immanuel Kant, Cicero, David Hume, Arthur Schopenhauer
+- [Decision theory](https://famousphilosophers.biblioverse.org/topics/decision-theory.html): Blaise Pascal, Frank P. Ramsey, David Lewis, Leonard Jimmie Savage, Brian Skyrms
+- [Childhood](https://famousphilosophers.biblioverse.org/topics/childhood.html): Jean-Jacques Rousseau, John Locke, Matthew Lipman, Gareth Matthews, Joel Feinberg
+- [Old age](https://famousphilosophers.biblioverse.org/topics/old-age.html): Aristotle, Plato, Simone de Beauvoir, Cicero, Arthur Schopenhauer
+- [Grief](https://famousphilosophers.biblioverse.org/topics/grief.html): Confucius, Cicero, Søren Kierkegaard, Plutarch, Seneca the Younger
+- [Madness and mental health](https://famousphilosophers.biblioverse.org/topics/madness-and-mental-health.html): Georg Wilhelm Friedrich Hegel, Michel Foucault, Jacques Derrida, Karl Jaspers, Gilles Deleuze
+- [Organ donation](https://famousphilosophers.biblioverse.org/topics/organ-donation.html): Michael Sandel, Janet Radcliffe Richards, John Harris, Julian Savulescu, Debra Satz
+- [Cloning](https://famousphilosophers.biblioverse.org/topics/cloning.html): Jürgen Habermas, Jean Baudrillard, Hilary Putnam, Hans Jonas, Philip Kitcher
+- [Gene editing](https://famousphilosophers.biblioverse.org/topics/gene-editing.html): Jürgen Habermas, Francis Fukuyama, Nick Bostrom, Michael Sandel, Philip Kitcher
+- [Pandemics](https://famousphilosophers.biblioverse.org/topics/pandemics.html): Jürgen Habermas, Slavoj Žižek, Judith Butler, Bruno Latour, Giorgio Agamben
+- [Vaccination](https://famousphilosophers.biblioverse.org/topics/vaccination.html): Immanuel Kant, Voltaire, Jean Le Rond d'Alembert, Jason Brennan, Julian Savulescu
+- [Consent](https://famousphilosophers.biblioverse.org/topics/consent.html): Jean-Jacques Rousseau, John Locke, Thomas Hobbes, David Hume, Catharine A. MacKinnon
+- [Shame and guilt](https://famousphilosophers.biblioverse.org/topics/shame-and-guilt.html): Aristotle, Friedrich Nietzsche, Jean-Paul Sartre, Martin Heidegger, Søren Kierkegaard
+- [Charity](https://famousphilosophers.biblioverse.org/topics/charity.html): Thomas Aquinas, Cicero, John Stuart Mill, Maimonides, Peter Singer
+- [Punishment](https://famousphilosophers.biblioverse.org/topics/punishment.html): Plato, Immanuel Kant, Friedrich Nietzsche, Georg Wilhelm Friedrich Hegel, Michel Foucault
+- [Corruption](https://famousphilosophers.biblioverse.org/topics/corruption.html): Aristotle, Plato, Jean-Jacques Rousseau, Niccolò Machiavelli, Chanakya
+- [Police](https://famousphilosophers.biblioverse.org/topics/police.html): Adam Smith, Georg Wilhelm Friedrich Hegel, Michel Foucault, Johann Gottlieb Fichte, Jeremy Bentham
+- [Paternalism](https://famousphilosophers.biblioverse.org/topics/paternalism.html): Immanuel Kant, John Stuart Mill, Richard Thaler, Cass Sunstein, James Childress
+- [Forms of government](https://famousphilosophers.biblioverse.org/topics/forms-of-government.html): Aristotle, Plato, Immanuel Kant, Thomas Aquinas, Jean-Jacques Rousseau
+- [Games](https://famousphilosophers.biblioverse.org/topics/games.html): Ludwig Wittgenstein, Friedrich Schiller, Hans-Georg Gadamer, Johan Huizinga, Roger Caillois
+- [Game theory](https://famousphilosophers.biblioverse.org/topics/game-theory.html): Jaakko Hintikka, David Lewis, Derek Parfit, David Gauthier, Kenneth Binmore
+- [Space exploration](https://famousphilosophers.biblioverse.org/topics/space-exploration.html): Hannah Arendt, Emmanuel Levinas, Nick Bostrom, Nikolai Fyodorov, Günther Anders
+- [Social media](https://famousphilosophers.biblioverse.org/topics/social-media.html): Jürgen Habermas, Luciano Floridi, Byung-Chul Han, Bernard Stiegler, Pierre Lévy
+- [Cinema](https://famousphilosophers.biblioverse.org/topics/cinema.html): Henri Bergson, Theodor W. Adorno, Slavoj Žižek, Walter Benjamin, Gilles Deleuze
+- [Fashion](https://famousphilosophers.biblioverse.org/topics/fashion.html): Immanuel Kant, Adam Smith, Herbert Spencer, Giacomo Leopardi, Walter Benjamin
+- [Taboo](https://famousphilosophers.biblioverse.org/topics/taboo.html): Émile Durkheim, Wilhelm Wundt, Theodor W. Adorno, Claude Lévi-Strauss, Margaret Mead
+- [The problem of evil: writings](https://famousphilosophers.biblioverse.org/topics/the-problem-of-evil-writings.html): Immanuel Kant, Voltaire, Augustine of Hippo, Thomas Aquinas, Gottfried Wilhelm Leibniz
+- [Religiosity](https://famousphilosophers.biblioverse.org/topics/religiosity.html): Jesus, Confucius, Muhammad, Siddhartha Gautama, Moses
+- [Leaders and revolutionaries](https://famousphilosophers.biblioverse.org/topics/leaders-and-revolutionaries.html): Barack Obama, Nelson Mandela, Vladimir Lenin, Mahatma Gandhi, Che Guevara
+- [Europe](https://famousphilosophers.biblioverse.org/areas/by-continent.html#europe): Isaac Newton, Albert Einstein, Aristotle, Plato, Karl Marx
+- [Asia](https://famousphilosophers.biblioverse.org/areas/by-continent.html#asia): Confucius, Mahatma Gandhi, Rabindranath Tagore, Avicenna, Pythagoras
+- [Africa](https://famousphilosophers.biblioverse.org/areas/by-continent.html#africa): Nelson Mandela, Augustine of Hippo, Kwame Nkrumah, Albert Camus, Ibn Khaldun
+- [North America](https://famousphilosophers.biblioverse.org/areas/by-continent.html#north-america): Noam Chomsky, Benjamin Franklin, Isaac Asimov, Milton Friedman, Carl Sagan
+- [Latin America and the Caribbean](https://famousphilosophers.biblioverse.org/areas/by-continent.html#latin-america-and-the-caribbean): Che Guevara, José Martí, Juana Inés de la Cruz, Frantz Fanon, Paulo Freire
+- [Oceania](https://famousphilosophers.biblioverse.org/areas/by-continent.html#oceania): John Eccles, Peter Singer, David Chalmers, Samuel Alexander, J. L. Mackie
+- [Women philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#women-philosophers): Rosa Luxemburg, Murasaki Shikibu, Simone de Beauvoir, Ada Lovelace, Mary Wollstonecraft
+- [Black philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#black-philosophers): Léopold Sédar Senghor, Frederick Douglass, Steve Biko, Angela Davis, W. E. B. Du Bois
+- [LGBTQIA+ philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#lgbtqia-philosophers): Alan Turing, Simone de Beauvoir, Ludwig Wittgenstein, Michel Foucault, Judith Butler
+- [Best teaching and writing](https://famousphilosophers.biblioverse.org/areas/special-lists.html#best-teaching-and-writing): Stephen Law, Julian Baggini, James Rachels, Peter Singer, Nigel Warburton
+- [Brazilian philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#brazilian-philosophers): Paulo Freire, Leonardo Boff, Olavo de Carvalho, Vilém Flusser, Vicente Ferreira da Silva
+- [Brazilian women philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#brazilian-women-philosophers): Djamila Ribeiro, Lélia Gonzalez, Maria Firmina dos Reis, Maria Lacerda de Moura, Heleieth Saffioti
+
+- [By country](https://famousphilosophers.biblioverse.org/countries.html): 145 countries
+- [About](https://famousphilosophers.biblioverse.org/about.html)
+- [Versão em português](https://famousphilosophers.biblioverse.org/br/)
