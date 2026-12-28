@@ -63,7 +63,7 @@
 - [Longtermism](https://famousphilosophers.biblioverse.org/areas/ethics.html#longtermism): John Stuart Mill, Jeremy Bentham, John Rawls, Peter Singer, Nick Bostrom
 - [Neuroethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#neuroethics): Patricia Churchland, Michael Gazzaniga, Thomas Metzinger, Anders Sandberg, Nikolas Rose
 - [Climate ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#climate-ethics): Peter Singer, Cass Sunstein, Chris Cuomo, Kohei Saito, Clive Hamilton
-- [Bioethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#bioethics): Peter Singer, Hans Jonas, Judith Jarvis Thomson, Mary Warnock, Baroness Warnock, James Rachels
+- [Bioethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#bioethics): Peter Singer, Hans Jonas, Judith Jarvis Thomson, Mary Warnock, Baroness Warnock, Paul Farmer
 - [Animal ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#animal-ethics): Charles Darwin, Pythagoras, Arthur Schopenhauer, David Hume, Plutarch
 - [New animal ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#new-animal-ethics): Peter Singer, Martha Nussbaum, Will Kymlicka, David Pearce, Thomas Metzinger
 - [Environmental ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#environmental-ethics): Henry David Thoreau, Albert Schweitzer, Vandana Shiva, Murray Bookchin, Arne Næss
@@ -120,7 +120,7 @@
 - [Liberalism, conservatism and republicanism](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#liberalism-conservatism-and-republicanism): Immanuel Kant, Voltaire, Adam Smith, Niccolò Machiavelli, John Locke
 - [Marxism, socialism and anarchism](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#marxism-socialism-and-anarchism): Karl Marx, Noam Chomsky, Rosa Luxemburg, Friedrich Engels, Antonio Gramsci
 - [Philosophy of law](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#philosophy-of-law): Plato, Immanuel Kant, Thomas Aquinas, Georg Wilhelm Friedrich Hegel, Cicero
-- [Feminism and gender](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#feminism-and-gender): Simone de Beauvoir, Mary Wollstonecraft, John Stuart Mill, Judith Butler, Angela Davis
+- [Feminism and gender](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#feminism-and-gender): Simone de Beauvoir, Mary Wollstonecraft, John Stuart Mill, Ruth Bader Ginsburg, Judith Butler
 - [Race, colonialism and liberation](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#race-colonialism-and-liberation): Kwame Nkrumah, Edward Said, Frederick Douglass, Angela Davis, W. E. B. Du Bois
 - [Philosophy of disability](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#philosophy-of-disability): Amartya Sen, Peter Singer, Erving Goffman, Martha Nussbaum, Ronald Dworkin
 - [Ethics of immigration](https://famousphilosophers.biblioverse.org/areas/political-philosophy-and-law.html#ethics-of-immigration): Immanuel Kant, Hannah Arendt, Jacques Derrida, Peter Singer, Giorgio Agamben
