@@ -200,7 +200,7 @@
 - [Sentience](https://famousphilosophers.biblioverse.org/topics/sentience.html): René Descartes, Jeremy Bentham, Peter Singer, Daniel Dennett, Thomas Nagel
 - [Consuming animals](https://famousphilosophers.biblioverse.org/topics/consuming-animals.html): Mahatma Gandhi, Leo Tolstoy, Pythagoras, Arthur Schopenhauer, Plutarch
 - [Wild animal suffering](https://famousphilosophers.biblioverse.org/topics/wild-animal-suffering.html): John Stuart Mill, Martha Nussbaum, Will Kymlicka, Oscar Horta, Yew-Kwang Ng
-- [Welfare biology](https://famousphilosophers.biblioverse.org/topics/welfare-biology.html): Oscar Horta, Yew-Kwang Ng, Mikel Torres, Catia Faria, Luciano Carlos Cunha
+- [Welfare biology](https://famousphilosophers.biblioverse.org/topics/welfare-biology.html): Oscar Horta, Yew-Kwang Ng, Mikel Torres, Catia Faria, Yves Bonnardel
 - [Artificial intelligence](https://famousphilosophers.biblioverse.org/topics/artificial-intelligence.html): Alan Turing, Yuval Noah Harari, Daniel Dennett, John Searle, Luciano Floridi
 - [Human enhancement](https://famousphilosophers.biblioverse.org/topics/human-enhancement.html): Jürgen Habermas, Francis Fukuyama, Nick Bostrom, Peter Sloterdijk, Michael Sandel
 - [Sex](https://famousphilosophers.biblioverse.org/topics/sex.html): Plato, Immanuel Kant, Augustine of Hippo, Thomas Aquinas, Jean-Paul Sartre

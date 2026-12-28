@@ -200,7 +200,7 @@
 - [Senciência](https://famousphilosophers.biblioverse.org/br/temas/senciencia.html): René Descartes, Jeremy Bentham, Peter Singer, Daniel Dennett, Thomas Nagel
 - [Consumo de animais](https://famousphilosophers.biblioverse.org/br/temas/vegetarianismo-e-veganismo.html): Mahatma Gandhi, Liev Tolstói, Pitágoras, Arthur Schopenhauer, Plutarco
 - [Sofrimento dos animais selvagens](https://famousphilosophers.biblioverse.org/br/temas/sofrimento-de-animais-selvagens.html): John Stuart Mill, Martha Nussbaum, Will Kymlicka, Oscar Horta, Yew-Kwang Ng
-- [Biologia do bem-estar](https://famousphilosophers.biblioverse.org/br/temas/biologia-do-bem-estar.html): Oscar Horta, Yew-Kwang Ng, Mikel Torres, Catia Faria, Luciano Carlos Cunha
+- [Biologia do bem-estar](https://famousphilosophers.biblioverse.org/br/temas/biologia-do-bem-estar.html): Oscar Horta, Yew-Kwang Ng, Mikel Torres, Catia Faria, Yves Bonnardel
 - [Inteligência artificial](https://famousphilosophers.biblioverse.org/br/temas/inteligencia-artificial.html): Alan Turing, Yuval Noah Harari, Daniel Dennett, John Searle, Luciano Floridi
 - [Melhoramento humano](https://famousphilosophers.biblioverse.org/br/temas/melhoramento-humano.html): Jürgen Habermas, Francis Fukuyama, Nick Bostrom, Peter Sloterdijk, Michael Sandel
 - [Sexo](https://famousphilosophers.biblioverse.org/br/temas/sexo.html): Platão, Immanuel Kant, Agostinho de Hipona, Tomás de Aquino, Jean-Paul Sartre
