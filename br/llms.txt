@@ -171,7 +171,6 @@
 - [Filosofia judaica](https://famousphilosophers.biblioverse.org/br/areas/tradicoes.html#judaica): Baruch Espinosa, Maimônides, Martin Buber, Fílon de Alexandria, Emmanuel Levinas
 - [Filosofia africana](https://famousphilosophers.biblioverse.org/br/areas/tradicoes.html#africana): Kwame Nkrumah, Julius Nyerere, Léopold Sédar Senghor, Ptahhotep, Anton Wilhelm Amo
 - [Filosofia latino-americana](https://famousphilosophers.biblioverse.org/br/areas/tradicoes.html#latino): José Martí, Sor Juana Inés de la Cruz, Paulo Freire, Andrés Bello, José Carlos Mariátegui
-- [Filosofia brasileira](https://famousphilosophers.biblioverse.org/br/areas/tradicoes.html#brasileira): Paulo Freire, Olavo de Carvalho, Vilém Flusser, Djamila Ribeiro, Roberto Mangabeira Unger
 - [Filosofia japonesa](https://famousphilosophers.biblioverse.org/br/areas/tradicoes.html#japonesa): Murasaki Shikibu, Zeami, Akiko Yosano, Kukai, Dogen
 - [Aborto](https://famousphilosophers.biblioverse.org/br/temas/aborto.html): Peter Singer, Ronald Dworkin, Philippa Foot, R. M. Hare, Judith Jarvis Thomson
 - [Eutanásia](https://famousphilosophers.biblioverse.org/br/temas/eutanasia.html): Peter Singer, Ronald Dworkin, Philippa Foot, John Finnis, James Rachels

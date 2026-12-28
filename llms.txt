@@ -171,7 +171,6 @@
 - [Jewish philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#jewish-philosophy): Baruch Spinoza, Maimonides, Martin Buber, Philo, Emmanuel Levinas
 - [African philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#african-philosophy): Kwame Nkrumah, Julius Nyerere, Léopold Sédar Senghor, Ptahhotep, Anton Wilhelm Amo
 - [Latin American philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#latin-american-philosophy): José Martí, Juana Inés de la Cruz, Paulo Freire, Andrés Bello, José Carlos Mariátegui
-- [Brazilian philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#brazilian-philosophy): Paulo Freire, Olavo de Carvalho, Vilém Flusser, Djamila Ribeiro, Roberto Mangabeira Unger
 - [Japanese philosophy](https://famousphilosophers.biblioverse.org/areas/world-traditions.html#japanese-philosophy): Murasaki Shikibu, Zeami Motokiyo, Yosano Akiko, Kūkai, Dōgen
 - [Abortion](https://famousphilosophers.biblioverse.org/topics/abortion.html): Peter Singer, Ronald Dworkin, Philippa Foot, R. M. Hare, Judith Jarvis Thomson
 - [Euthanasia](https://famousphilosophers.biblioverse.org/topics/euthanasia.html): Peter Singer, Ronald Dworkin, Philippa Foot, John Finnis, James Rachels
