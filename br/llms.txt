@@ -55,7 +55,7 @@
 - [Metaética](https://famousphilosophers.biblioverse.org/br/areas/etica.html#metaetica): Platão, Immanuel Kant, David Hume, Sam Harris, A. J. Ayer
 - [Ética normativa](https://famousphilosophers.biblioverse.org/br/areas/etica.html#normativa): Aristóteles, Immanuel Kant, John Stuart Mill, Jeremy Bentham, John Rawls
 - [Psicologia moral](https://famousphilosophers.biblioverse.org/br/areas/etica.html#psicologia-moral): Aristóteles, Platão, Immanuel Kant, Friedrich Nietzsche, Adam Smith
-- [Ética da tecnologia e da IA](https://famousphilosophers.biblioverse.org/br/areas/etica.html#etica-tecnologia): Martin Heidegger, Yuval Noah Harari, Herbert Marcuse, Luciano Floridi, Nick Bostrom
+- [Ética da tecnologia e da IA](https://famousphilosophers.biblioverse.org/br/areas/etica.html#etica-tecnologia): Isaac Asimov, Martin Heidegger, Yuval Noah Harari, Herbert Marcuse, Luciano Floridi
 - [Filosofia da inteligência artificial](https://famousphilosophers.biblioverse.org/br/areas/etica.html#filosofia-ia): Alan Turing, Isaac Asimov, Daniel Dennett, Hilary Putnam, John Searle
 - [Riscos existenciais](https://famousphilosophers.biblioverse.org/br/areas/etica.html#riscos-existenciais): Bertrand Russell, H. G. Wells, Carl Sagan, Karl Jaspers, Nick Bostrom
 - [Riscos de sofrimento](https://famousphilosophers.biblioverse.org/br/areas/etica.html#riscos-sofrimento): Nick Bostrom, Eliezer Yudkowsky, David Pearce, Stefan Lorenz Sorgner, Thomas Metzinger

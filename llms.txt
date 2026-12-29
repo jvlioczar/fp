@@ -55,7 +55,7 @@
 - [Metaethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#metaethics): Plato, Immanuel Kant, David Hume, Sam Harris, A. J. Ayer
 - [Normative ethics](https://famousphilosophers.biblioverse.org/areas/ethics.html#normative-ethics): Aristotle, Immanuel Kant, John Stuart Mill, Jeremy Bentham, John Rawls
 - [Moral psychology](https://famousphilosophers.biblioverse.org/areas/ethics.html#moral-psychology): Aristotle, Plato, Immanuel Kant, Friedrich Nietzsche, Adam Smith
-- [Ethics of technology and AI](https://famousphilosophers.biblioverse.org/areas/ethics.html#ethics-of-technology-and-ai): Martin Heidegger, Yuval Noah Harari, Herbert Marcuse, Luciano Floridi, Nick Bostrom
+- [Ethics of technology and AI](https://famousphilosophers.biblioverse.org/areas/ethics.html#ethics-of-technology-and-ai): Isaac Asimov, Martin Heidegger, Yuval Noah Harari, Herbert Marcuse, Luciano Floridi
 - [Philosophy of artificial intelligence](https://famousphilosophers.biblioverse.org/areas/ethics.html#philosophy-of-artificial-intelligence): Alan Turing, Isaac Asimov, Daniel Dennett, Hilary Putnam, John Searle
 - [Existential risks](https://famousphilosophers.biblioverse.org/areas/ethics.html#existential-risks): Bertrand Russell, H. G. Wells, Carl Sagan, Karl Jaspers, Nick Bostrom
 - [Suffering risks](https://famousphilosophers.biblioverse.org/areas/ethics.html#suffering-risks): Nick Bostrom, Eliezer Yudkowsky, David Pearce, Stefan Lorenz Sorgner, Thomas Metzinger
