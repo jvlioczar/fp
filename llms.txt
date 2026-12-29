@@ -4,13 +4,13 @@
 
 ## Quick answers
 
-- Who are the most famous philosophers? By the number of Wikipedia languages with an article, counted on 28 December 2026, the first are Confucius, Isaac Newton and Albert Einstein.
+- Who are the most famous philosophers? By the number of Wikipedia languages with an article, counted on 28 December 2026, the first are Confucius, Aristotle and Plato.
 - How is the ranking made? The order follows the number of Wikipedia languages with an article about the person. It measures fame, not quality. Only a few special lists follow an editorial choice.
 - Which areas of philosophy have their own ranking? Metaphysics, Epistemology, Logic, Ethics, Political Philosophy and Law, Aesthetics and Philosophy of Art, Philosophy of Mind, Philosophy of Language, Philosophy of Science, Philosophy of Religion, Other areas, plus lists by period, tradition, country and continent.
 
 ## Areas
 
-- [Overall](https://famousphilosophers.biblioverse.org/areas/overall.html): The names that have weighed most in philosophy as a whole, across all areas and periods. Top: Confucius, Isaac Newton, Albert Einstein, Aristotle, Plato, Karl Marx, Vladimir Lenin, Mahatma Gandhi, Galileo Galilei, Socrates.
+- [Overall](https://famousphilosophers.biblioverse.org/areas/overall.html): The names that have weighed most in philosophy as a whole, across all areas and periods. Top: Confucius, Aristotle, Plato, Karl Marx, Mahatma Gandhi, Socrates, Johann Wolfgang von Goethe, Leo Tolstoy, René Descartes, Victor Hugo.
 - [Metaphysics](https://famousphilosophers.biblioverse.org/areas/metaphysics.html): What exists and how reality is structured. Top: Aristotle, Plato, René Descartes, Immanuel Kant, Friedrich Nietzsche, Augustine of Hippo, Thomas Aquinas, Avicenna, Gottfried Wilhelm Leibniz, Laozi.
 - [Epistemology](https://famousphilosophers.biblioverse.org/areas/epistemology.html): What it is to know, justify and doubt. Top: Aristotle, Plato, René Descartes, Immanuel Kant, Augustine of Hippo, Jean-Jacques Rousseau, Avicenna, Gottfried Wilhelm Leibniz, John Locke, Ludwig Wittgenstein.
 - [Logic](https://famousphilosophers.biblioverse.org/areas/logic.html): The forms of valid reasoning. Top: Aristotle, René Descartes, Immanuel Kant, Thomas Aquinas, Avicenna, Gottfried Wilhelm Leibniz, Ludwig Wittgenstein, Bertrand Russell, Francis Bacon, Averroes.

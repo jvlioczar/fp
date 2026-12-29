@@ -4,13 +4,13 @@
 
 ## Respostas rápidas
 
-- Quais são os filósofos mais famosos? Pelo número de idiomas em que há artigo na Wikipédia, contado em 28 de dezembro de 2026, os primeiros são Confúcio, Isaac Newton e Albert Einstein.
+- Quais são os filósofos mais famosos? Pelo número de idiomas em que há artigo na Wikipédia, contado em 28 de dezembro de 2026, os primeiros são Confúcio, Aristóteles e Platão.
 - Como o ranking é feito? A ordem segue o número de idiomas da Wikipédia com artigo sobre a pessoa. Mede fama, não qualidade. Só algumas listas especiais seguem escolha editorial.
 - Quais áreas da filosofia têm ranking próprio? Metafísica, Epistemologia, Lógica, Ética, Filosofia Política e do Direito, Estética e Filosofia da Arte, Filosofia da Mente, Filosofia da Linguagem, Filosofia da Ciência, Filosofia da Religião, Outras áreas, além de listas por época, tradição, país e continente.
 
 ## Áreas
 
-- [Geral](https://famousphilosophers.biblioverse.org/br/areas/geral.html): Os nomes que mais pesaram no conjunto da filosofia, de todas as áreas e épocas. Primeiros: Confúcio, Isaac Newton, Albert Einstein, Aristóteles, Platão, Karl Marx, Vladimir Lênin, Mahatma Gandhi, Galileu Galilei, Sócrates.
+- [Geral](https://famousphilosophers.biblioverse.org/br/areas/geral.html): Os nomes que mais pesaram no conjunto da filosofia, de todas as áreas e épocas. Primeiros: Confúcio, Aristóteles, Platão, Karl Marx, Mahatma Gandhi, Sócrates, Johann Wolfgang von Goethe, Liev Tolstói, René Descartes, Victor Hugo.
 - [Metafísica](https://famousphilosophers.biblioverse.org/br/areas/metafisica.html): O que existe e como a realidade se estrutura. Primeiros: Aristóteles, Platão, René Descartes, Immanuel Kant, Friedrich Nietzsche, Agostinho de Hipona, Tomás de Aquino, Avicena (Ibn Sina), G. W. Leibniz, Laozi.
 - [Epistemologia](https://famousphilosophers.biblioverse.org/br/areas/epistemologia.html): O que é conhecer, justificar e duvidar. Primeiros: Aristóteles, Platão, René Descartes, Immanuel Kant, Agostinho de Hipona, Jean-Jacques Rousseau, Avicena (Ibn Sina), G. W. Leibniz, John Locke, Ludwig Wittgenstein.
 - [Lógica](https://famousphilosophers.biblioverse.org/br/areas/logica.html): As formas do raciocínio válido. Primeiros: Aristóteles, René Descartes, Immanuel Kant, Tomás de Aquino, Avicena (Ibn Sina), G. W. Leibniz, Ludwig Wittgenstein, Bertrand Russell, Francis Bacon, Averróis (Ibn Rushd).
