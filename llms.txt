@@ -1,6 +1,6 @@
 # Famous Philosophers
 
-> Rankings of philosophers by area, subfield, country, continent and topic. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. A BiblioVerse project.
+> Rankings of philosophers and thinkers by area, subfield, country, continent and topic. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. A BiblioVerse project.
 
 ## Quick answers
 
