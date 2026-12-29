@@ -208,7 +208,7 @@
 - [Nudity](https://famousphilosophers.biblioverse.org/topics/nudity.html): Michel de Montaigne, Jacques Derrida, Giorgio Agamben, Jean-Luc Nancy, Mario Perniola
 - [Pornography](https://famousphilosophers.biblioverse.org/topics/pornography.html): Andrea Dworkin, Catharine A. MacKinnon, Helen Longino, Alan Soble, Louise Antony
 - [Prostitution](https://famousphilosophers.biblioverse.org/topics/prostitution.html): Martha Nussbaum, Carole Pateman, Elizabeth S. Anderson, Jason Brennan, Debra Satz
-- [Gender and identity](https://famousphilosophers.biblioverse.org/topics/gender-and-identity.html): Simone de Beauvoir, Judith Butler, Monique Wittig, Seyla Benhabib, Julia Serano
+- [Gender and identity](https://famousphilosophers.biblioverse.org/topics/gender-and-identity.html): Simone de Beauvoir, Judith Butler, Germaine Greer, Monique Wittig, Seyla Benhabib
 - [Love and affection](https://famousphilosophers.biblioverse.org/topics/love-and-affection.html): Plato, Georg Wilhelm Friedrich Hegel, Baruch Spinoza, Rumi, Michel de Montaigne
 - [Friendship](https://famousphilosophers.biblioverse.org/topics/friendship.html): Aristotle, Cicero, Michel de Montaigne, Jacques Derrida, Julia Annas
 - [Marriage and family](https://famousphilosophers.biblioverse.org/topics/marriage-and-family.html): Immanuel Kant, Friedrich Engels, Bertrand Russell, John Stuart Mill, Sally Haslanger
@@ -270,7 +270,7 @@
 - [Africa](https://famousphilosophers.biblioverse.org/areas/by-continent.html#africa): Nelson Mandela, Augustine of Hippo, Kwame Nkrumah, Albert Camus, Ibn Khaldun
 - [North America](https://famousphilosophers.biblioverse.org/areas/by-continent.html#north-america): Noam Chomsky, Benjamin Franklin, Isaac Asimov, Milton Friedman, Carl Sagan
 - [Latin America and the Caribbean](https://famousphilosophers.biblioverse.org/areas/by-continent.html#latin-america-and-the-caribbean): Che Guevara, José Martí, Juana Inés de la Cruz, Frantz Fanon, Paulo Freire
-- [Oceania](https://famousphilosophers.biblioverse.org/areas/by-continent.html#oceania): John Eccles, Peter Singer, David Chalmers, Samuel Alexander, J. L. Mackie
+- [Oceania](https://famousphilosophers.biblioverse.org/areas/by-continent.html#oceania): Germaine Greer, John Eccles, Peter Singer, David Chalmers, Samuel Alexander
 - [Women philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#women-philosophers): Rosa Luxemburg, Murasaki Shikibu, Simone de Beauvoir, Ada Lovelace, Mary Wollstonecraft
 - [Black philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#black-philosophers): Léopold Sédar Senghor, Frederick Douglass, Steve Biko, Angela Davis, W. E. B. Du Bois
 - [LGBTQIA+ philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#lgbtqia-philosophers): Alan Turing, Simone de Beauvoir, Ludwig Wittgenstein, Michel Foucault, Judith Butler
