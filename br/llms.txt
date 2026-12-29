@@ -185,9 +185,9 @@
 - [Violência e não violência](https://famousphilosophers.biblioverse.org/br/temas/violencia-e-nao-violencia.html): Mahatma Gandhi, Liev Tolstói, Jean-Paul Sartre, Bertrand Russell, Hannah Arendt
 - [Desobediência civil](https://famousphilosophers.biblioverse.org/br/temas/desobediencia-civil.html): Platão, Mahatma Gandhi, Bertrand Russell, Hannah Arendt, Henry David Thoreau
 - [Democracia](https://famousphilosophers.biblioverse.org/br/temas/democracia.html): Aristóteles, Platão, Jean-Jacques Rousseau, Baruch Espinosa, Karl Popper
-- [Liberdade de expressão](https://famousphilosophers.biblioverse.org/br/temas/liberdade-de-expressao.html): Immanuel Kant, Voltaire, Baruch Espinosa, John Milton, Karl Popper
+- [Liberdade de expressão](https://famousphilosophers.biblioverse.org/br/temas/liberdade-de-expressao.html): Immanuel Kant, Voltaire, Baruch Espinosa, Julian Assange, John Milton
 - [Censura e desinformação](https://famousphilosophers.biblioverse.org/br/temas/censura-e-desinformacao.html): Platão, Karl Marx, Immanuel Kant, George Orwell, Noam Chomsky
-- [Privacidade e vigilância](https://famousphilosophers.biblioverse.org/br/temas/privacidade-e-vigilancia.html): George Orwell, Michel Foucault, Jeremy Bentham, Gilles Deleuze, Thomas Nagel
+- [Privacidade e vigilância](https://famousphilosophers.biblioverse.org/br/temas/privacidade-e-vigilancia.html): George Orwell, Julian Assange, Michel Foucault, Jeremy Bentham, Gilles Deleuze
 - [Propriedade](https://famousphilosophers.biblioverse.org/br/temas/propriedade.html): Aristóteles, Platão, Karl Marx, Immanuel Kant, Tomás de Aquino
 - [Desigualdade](https://famousphilosophers.biblioverse.org/br/temas/desigualdade.html): Aristóteles, Karl Marx, Jean-Jacques Rousseau, Mary Wollstonecraft, Amartya Sen
 - [Pobreza global](https://famousphilosophers.biblioverse.org/br/temas/pobreza-global.html): Amartya Sen, John Rawls, Peter Singer, Martha Nussbaum, Thomas Nagel
@@ -270,7 +270,7 @@
 - [África](https://famousphilosophers.biblioverse.org/br/areas/continentes.html#africa): Nelson Mandela, Agostinho de Hipona, Kwame Nkrumah, Albert Camus, Ibn Khaldun
 - [América do Norte](https://famousphilosophers.biblioverse.org/br/areas/continentes.html#america-norte): Noam Chomsky, Benjamin Franklin, Isaac Asimov, Milton Friedman, Carl Sagan
 - [América Latina e Caribe](https://famousphilosophers.biblioverse.org/br/areas/continentes.html#america-latina): Che Guevara, José Martí, Sor Juana Inés de la Cruz, Frantz Fanon, Paulo Freire
-- [Oceania](https://famousphilosophers.biblioverse.org/br/areas/continentes.html#oceania): Germaine Greer, John Eccles, Peter Singer, David Chalmers, Samuel Alexander
+- [Oceania](https://famousphilosophers.biblioverse.org/br/areas/continentes.html#oceania): Julian Assange, Germaine Greer, John Eccles, Peter Singer, David Chalmers
 - [Filósofas mulheres](https://famousphilosophers.biblioverse.org/br/areas/especiais.html#mulheres): Rosa Luxemburgo, Murasaki Shikibu, Simone de Beauvoir, Ada Lovelace, Mary Wollstonecraft
 - [Filósofos negros](https://famousphilosophers.biblioverse.org/br/areas/especiais.html#negros): Léopold Sédar Senghor, Frederick Douglass, Steve Biko, Angela Davis, W. E. B. Du Bois
 - [Filósofos LGBTQIA+](https://famousphilosophers.biblioverse.org/br/areas/especiais.html#lgbtqia): Alan Turing, Simone de Beauvoir, Ludwig Wittgenstein, Michel Foucault, Judith Butler

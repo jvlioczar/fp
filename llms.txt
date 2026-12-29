@@ -185,9 +185,9 @@
 - [Violence and non-violence](https://famousphilosophers.biblioverse.org/topics/violence-and-non-violence.html): Mahatma Gandhi, Leo Tolstoy, Jean-Paul Sartre, Bertrand Russell, Hannah Arendt
 - [Civil disobedience](https://famousphilosophers.biblioverse.org/topics/civil-disobedience.html): Plato, Mahatma Gandhi, Bertrand Russell, Hannah Arendt, Henry David Thoreau
 - [Democracy](https://famousphilosophers.biblioverse.org/topics/democracy.html): Aristotle, Plato, Jean-Jacques Rousseau, Baruch Spinoza, Karl Popper
-- [Freedom of speech](https://famousphilosophers.biblioverse.org/topics/freedom-of-speech.html): Immanuel Kant, Voltaire, Baruch Spinoza, John Milton, Karl Popper
+- [Freedom of speech](https://famousphilosophers.biblioverse.org/topics/freedom-of-speech.html): Immanuel Kant, Voltaire, Baruch Spinoza, Julian Assange, John Milton
 - [Censorship and disinformation](https://famousphilosophers.biblioverse.org/topics/censorship-and-disinformation.html): Plato, Karl Marx, Immanuel Kant, George Orwell, Noam Chomsky
-- [Privacy and surveillance](https://famousphilosophers.biblioverse.org/topics/privacy-and-surveillance.html): George Orwell, Michel Foucault, Jeremy Bentham, Gilles Deleuze, Thomas Nagel
+- [Privacy and surveillance](https://famousphilosophers.biblioverse.org/topics/privacy-and-surveillance.html): George Orwell, Julian Assange, Michel Foucault, Jeremy Bentham, Gilles Deleuze
 - [Property](https://famousphilosophers.biblioverse.org/topics/property.html): Aristotle, Plato, Karl Marx, Immanuel Kant, Thomas Aquinas
 - [Inequality](https://famousphilosophers.biblioverse.org/topics/inequality.html): Aristotle, Karl Marx, Jean-Jacques Rousseau, Mary Wollstonecraft, Amartya Sen
 - [Global poverty](https://famousphilosophers.biblioverse.org/topics/global-poverty.html): Amartya Sen, John Rawls, Peter Singer, Martha Nussbaum, Thomas Nagel
@@ -270,7 +270,7 @@
 - [Africa](https://famousphilosophers.biblioverse.org/areas/by-continent.html#africa): Nelson Mandela, Augustine of Hippo, Kwame Nkrumah, Albert Camus, Ibn Khaldun
 - [North America](https://famousphilosophers.biblioverse.org/areas/by-continent.html#north-america): Noam Chomsky, Benjamin Franklin, Isaac Asimov, Milton Friedman, Carl Sagan
 - [Latin America and the Caribbean](https://famousphilosophers.biblioverse.org/areas/by-continent.html#latin-america-and-the-caribbean): Che Guevara, José Martí, Juana Inés de la Cruz, Frantz Fanon, Paulo Freire
-- [Oceania](https://famousphilosophers.biblioverse.org/areas/by-continent.html#oceania): Germaine Greer, John Eccles, Peter Singer, David Chalmers, Samuel Alexander
+- [Oceania](https://famousphilosophers.biblioverse.org/areas/by-continent.html#oceania): Julian Assange, Germaine Greer, John Eccles, Peter Singer, David Chalmers
 - [Women philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#women-philosophers): Rosa Luxemburg, Murasaki Shikibu, Simone de Beauvoir, Ada Lovelace, Mary Wollstonecraft
 - [Black philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#black-philosophers): Léopold Sédar Senghor, Frederick Douglass, Steve Biko, Angela Davis, W. E. B. Du Bois
 - [LGBTQIA+ philosophers](https://famousphilosophers.biblioverse.org/areas/special-lists.html#lgbtqia-philosophers): Alan Turing, Simone de Beauvoir, Ludwig Wittgenstein, Michel Foucault, Judith Butler
