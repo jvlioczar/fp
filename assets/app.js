@@ -17,9 +17,13 @@ var PT = document.documentElement.lang.indexOf('pt') === 0;
     caixa.textContent = '';
     caixa.hidden = t.length < 2;
     if (caixa.hidden || !window.BUSCA) return;
-    BUSCA.l.filter(function (x) { return limpa(x[0]).indexOf(t) >= 0; }).slice(0, 5)
+    // listas cujo nome contém o que foi digitado: a de nome igual vem primeiro
+    function peso(x) { var n = limpa(x[0]); return n === t ? 0 : n.indexOf(t) === 0 ? 1 : 2; }
+    BUSCA.l.filter(function (x) { return limpa(x[0]).indexOf(t) >= 0; }).sort(function (a, b) { return peso(a) - peso(b); }).slice(0, 20)
       .forEach(function (x) { linha(x[0], PT ? 'lista' : 'list', x[1]); });
-    BUSCA.f.filter(function (n) { return limpa(n).indexOf(t) >= 0; }).slice(0, 7)
+    // quem busca um país quer as listas, não os nomes
+    var pais = (BUSCA.c || []).some(function (c) { var n = limpa(c); return n === t || (t.length > 3 && n.indexOf(t) === 0); });
+    if (!pais) BUSCA.f.filter(function (n) { return limpa(n).indexOf(t) >= 0; }).slice(0, 7)
       .forEach(function (n) { linha(n, (BUSCA.r || {})[n] || (PT ? 'filósofo' : 'philosopher'), (PT ? 'filosofos' : 'philosophers') + '.html?q=' + encodeURIComponent(n)); });
     if (!caixa.children.length) { var li = document.createElement('li'); li.textContent = PT ? 'Nada encontrado.' : 'Nothing found.'; caixa.appendChild(li); }
   });
@@ -100,7 +104,7 @@ var PT = document.documentElement.lang.indexOf('pt') === 0;
     function por(aberta) {
       resto.forEach(function (li) { li.classList.toggle('fora', !aberta); });
       b.setAttribute('aria-expanded', aberta);
-      b.textContent = aberta ? (PT ? 'Mostrar só os 30 primeiros' : 'Show only the top 30')
+      b.textContent = aberta ? (PT ? 'Mostrar os 30 primeiros' : 'Show the first 30')
         : (PT ? 'Ver mais ' + resto.length + (resto.length > 1 ? ' nomes' : ' nome')
               : 'Show ' + resto.length + (resto.length > 1 ? ' more names' : ' more name'));
     }
